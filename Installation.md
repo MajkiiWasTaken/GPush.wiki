@@ -1,5 +1,3 @@
-# Installation
-
 GPush supports Windows and Linux.
 
 ## Windows
