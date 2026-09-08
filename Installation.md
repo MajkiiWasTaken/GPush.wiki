@@ -30,12 +30,51 @@ After installation, reload your PowerShell profile:
 . $PROFILE
 ```
 
-Test the installation:
+### PowerShell security warning
+
+On some Windows systems, PowerShell may display a security warning when the `gp` command is started:
+
+```text
+Run only scripts that you trust.
+Do you want to run ...\GPush\bin\gp.ps1?
+[D] Do not run  [R] Run once  [S] Suspend  [?] Help
+```
+
+If you installed GPush from a source you trust, unblock the installed launcher once:
+
+```powershell
+Unblock-File -Path "$env:LOCALAPPDATA\GPush\bin\gp.ps1"
+```
+
+Then test the installation:
 
 ```powershell
 gp --version
 gp --help
 ```
+
+To unblock all PowerShell scripts inside the GPush installation directory:
+
+```powershell
+Get-ChildItem "$env:LOCALAPPDATA\GPush" -Recurse -Filter *.ps1 | Unblock-File
+```
+
+> **Note:** `%LOCALAPPDATA%` is `cmd.exe` syntax.  
+> In PowerShell commands, use `$env:LOCALAPPDATA` instead.
+
+For example:
+
+```powershell
+$env:LOCALAPPDATA
+```
+
+Do not use this form in PowerShell:
+
+```powershell
+Unblock-File -Path %LOCALAPPDATA%\GPush\bin\gp.ps1
+```
+
+because PowerShell treats `%LOCALAPPDATA%` as a literal part of the path instead of expanding the environment variable.
 
 ## Linux
 
