@@ -1,1 +1,1 @@
-Author: Michal Švrček
+GPush Wiki · Author: Michal Švrček
