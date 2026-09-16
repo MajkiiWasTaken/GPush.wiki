@@ -21,10 +21,10 @@ Quick repositories
 
   Recent
   [1] GPush
-  [2] RSUManager
+  [2] Test
 
   Favorites
-  [3] Gateway
+  [3] LoremIpsum
 
 Project / number:
 ```
@@ -396,7 +396,7 @@ gp remote remove MyProject upstream
 Create an alias:
 
 ```text
-gp alias set manager RSUManager
+gp alias set manager Test
 ```
 
 Then use it like a normal repository name:
@@ -855,8 +855,8 @@ gp MyProject "Implement API changes"
 Or using a favorite repository and alias:
 
 ```text
-gp favorite add RSUManager
-gp alias set manager RSUManager
+gp favorite add Test
+gp alias set manager Test
 
 gp repo status manager
 gp manager "Fix vehicle update handling"
@@ -948,15 +948,15 @@ Add favorites:
 
 ```text
 gp favorite add GPush
-gp favorite add RSUManager
-gp favorite add Gateway
+gp favorite add Test
+gp favorite add LoremIpsum
 ```
 
 Create short aliases:
 
 ```text
-gp alias set rsu RSUManager
-gp alias set gw Gateway
+gp alias set rsu Test
+gp alias set gw LoremIpsum
 ```
 
 Then:
@@ -964,7 +964,7 @@ Then:
 ```text
 gp
 gp repo status rsu
-gp gw "Fix gateway configuration"
+gp gw "Fix LoremIpsum configuration"
 ```
 
 ---
