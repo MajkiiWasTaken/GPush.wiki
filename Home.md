@@ -1,5 +1,3 @@
-# GPush Wiki
-
 GPush is a small cross-platform Git helper for Windows and Linux.
 
 It provides repository discovery, safe commit/push workflows, synchronization,
